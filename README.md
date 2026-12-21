@@ -4,7 +4,7 @@
 ## 2. Implementation of different categories of operators.
 # Ex.No:1
   Build a C program to demonstrate the usage of different types of literals: integer, float, character, and string.  
-# Date : 
+# Date : 26/10/2026
 # Aim:
 To build a C program that prints integer, float,character, and string literals on the console using the printf() function.
 # Algorithm:
@@ -25,8 +25,25 @@ To build a C program that prints integer, float,character, and string literals o
    
 ### Step 4: 
    Stop
-# Program:
+## Program:
+```C
+
+#include <stdio.h>
+
+int main()
+{
+    printf("Integer: %d\n", 10);
+    printf("Float: %f\n", 10.5);
+    printf("Character: %c\n", 'A');
+    printf("String: %s\n", "Hello World");
+
+    return 0;
+}
+
+```
 # Output:
+<img width="1912" height="903" alt="Screenshot 2026-12-21 141843" src="https://github.com/user-attachments/assets/8c1ec9b1-b4fb-47db-bff0-be572a63d42d" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -35,7 +52,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-1- Module 1 - FoC
 # Ex.No:2
   Build a C program to display the value of a macro constant and a constant variable.
-# Date : 
+# Date : 26/10/2026
 # Aim:
   To build a C program that demonstrates the use of macro constants and constant variables.
 # Algorithm:
@@ -56,8 +73,28 @@ Thus, the program was implemented and executed successfully, and the required ou
   Use `printf()` to display the values of `PI` and `DAYS`.     
 ### Step 6:  
   Stop
-# Program:
+## Program:
+'''C
+
+#include <stdio.h>
+
+#define PI 3.14
+
+int main()
+{
+    const int radius = 5;
+
+    printf("Value of PI = %f\n", PI);
+    printf("Radius = %d\n", radius);
+    printf("Area of Circle = %f\n", PI * radius * radius);
+
+    return 0;
+}
+
+'''
 # Output:
+<img width="1902" height="902" alt="image" src="https://github.com/user-attachments/assets/b5e2da8b-4376-46f3-a8dc-827764ca2906" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -66,7 +103,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-1- Module 1 - FoC
 # Ex.No:3
   Build a C program to demonstrate the use of different data types such as int, float, double, and char, and display their values using printf().
-# Date : 
+# Date : 26/10/2026
 # Aim:
   To build a C program that declares variables of various data types—integer, float, double, and character—initializes them, and prints their values on the screen.
 # Algorithm:
@@ -80,15 +117,37 @@ Thus, the program was implemented and executed successfully, and the required ou
    Display their values using printf().
 ### Step 5:    
    Stop
-# Program:
+## Program:
+'''C
+
+#include <stdio.h>
+
+int main()
+{
+    int age = 18;
+    float height = 5.6;
+    double salary = 25000.5678;
+    char grade = 'A';
+
+    printf("Integer value = %d\n", age);
+    printf("Float value = %f\n", height);
+    printf("Double value = %lf\n", salary);
+    printf("Character value = %c\n", grade);
+
+    return 0;
+}
+
+'''
 # Output:
+<img width="1907" height="908" alt="image" src="https://github.com/user-attachments/assets/9bd80986-dc67-46a0-8ee3-82e19a5f81a5" />
+
 # Result: 
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
 # IAPR-1- Module 1 - FoC
 # Ex.No:4
   Build a C program to perform arithmetic and bitwise operations on two integers entered by the user. The program should display: Arithmetic operations: addition, subtraction, multiplication, division, and remainder. Bitwise operations: AND, OR, XOR, left shift, right shift, and NOT.
-# Date : 
+# Date : 26/10/2026
 # Aim:
   To build a C program that takes two integers as input and demonstrates the arithmetic and bitwise operations, displaying the results of each operation.
 # Algorithm:
@@ -119,8 +178,39 @@ Thus, the program was implemented and executed successfully, and the required ou
   Display the results of all operations using printf().
 ### Step 8:   
   Stop
-# Program:
+## Program:
+'''C
+
+#include <stdio.h>
+
+int main()
+{
+    int a, b;
+
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+
+    printf("\nArithmetic Operations:\n");
+    printf("Addition = %d\n", a + b);
+    printf("Subtraction = %d\n", a - b);
+    printf("Multiplication = %d\n", a * b);
+    printf("Division = %d\n", a / b);
+    printf("Modulus = %d\n", a % b);
+
+    printf("\nBitwise Operations:\n");
+    printf("AND = %d\n", a & b);
+    printf("OR = %d\n", a | b);
+    printf("XOR = %d\n", a ^ b);
+    printf("Left Shift = %d\n", a << 1);
+    printf("Right Shift = %d\n", a >> 1);
+
+    return 0;
+}
+
+'''
 # Output:
+<img width="1915" height="902" alt="image" src="https://github.com/user-attachments/assets/bd00009a-ef64-4d53-8d1c-f9779cfb0c3e" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -129,7 +219,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-1- Module 1 - FoC
 # Ex.No:5
   Develop a C program to check whether a given character is a vowel, consonant, digit, or special symbol using the ternary operator.
-# Date : 
+# Date : 26/10/2026
 # Aim:
   To develop and implement a C program that classifies a character as a vowel, consonant, digit, or special symbol using the ternary operator.
 # Algorithm:
@@ -164,8 +254,33 @@ Thus, the program was implemented and executed successfully, and the required ou
    Print "Special Symbol".
 ### Step 8:   
   Stop
-# Program:
+## Program:
+'''C
+
+#include <stdio.h>
+
+int main()
+{
+    char ch;
+
+    printf("Enter a character: ");
+    scanf("%c", &ch);
+
+    (ch >= '0' && ch <= '9') ?
+        printf("Digit") :
+    ((ch >= 'a' && ch <= 'z') || (ch >= 'A' && ch <= 'Z')) ?
+        ((ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u'||
+          ch=='A'||ch=='E'||ch=='I'||ch=='O'||ch=='U') ?
+            printf("Vowel") : printf("Consonant")) :
+        printf("Special Symbol");
+
+    return 0;
+}
+
+'''
 # Output:
+<img width="1917" height="916" alt="image" src="https://github.com/user-attachments/assets/cb53971a-e3d8-4af7-ac94-dc4bcf43850a" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
